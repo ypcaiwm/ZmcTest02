@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZmcTest02", "ZmcTest02\ZmcTest02.csproj", "{8056A764-5077-4C53-8ABB-3309B18DCAF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|x64.ActiveCfg = Debug|x64
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|x64.Build.0 = Debug|x64
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|x86.ActiveCfg = Debug|x86
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Debug|x86.Build.0 = Debug|x86
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|x64.ActiveCfg = Release|x64
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|x64.Build.0 = Release|x64
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|x86.ActiveCfg = Release|x86
+		{8056A764-5077-4C53-8ABB-3309B18DCAF7}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E5ED280-4E1C-4CFE-AF38-C4C202013E8B}
+	EndGlobalSection
+EndGlobal
